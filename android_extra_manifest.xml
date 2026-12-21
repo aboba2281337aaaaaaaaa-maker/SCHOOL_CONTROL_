@@ -1,0 +1,15 @@
+<receiver
+    android:name="com.carter.schoolcontrol.SchoolWidgetProvider"
+    android:label="SCHOOL CONTROL"
+    android:exported="true">
+    <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+        <action android:name="com.carter.schoolcontrol.REFRESH_WIDGET" />
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.TIME_SET" />
+        <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+    </intent-filter>
+    <meta-data
+        android:name="android.appwidget.provider"
+        android:resource="@xml/school_widget_info" />
+</receiver>
