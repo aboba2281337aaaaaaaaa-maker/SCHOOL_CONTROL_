@@ -12,6 +12,7 @@ fullscreen = 0
 android.permissions = RECEIVE_BOOT_COMPLETED
 android.api = 35
 android.minapi = 24
+android.accept_sdk_license = True
 android.archs = arm64-v8a
 android.add_src = android_src
 android.add_resources = android_res
