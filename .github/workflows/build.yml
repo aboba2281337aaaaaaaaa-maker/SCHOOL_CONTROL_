@@ -58,6 +58,5 @@ jobs:
           name: school-control-debug-apk
           path: bin/*.apk
           if-no-files-found: error
-0
 
 
